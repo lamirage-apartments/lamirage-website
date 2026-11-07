@@ -173,6 +173,28 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 .neighborhood #nearby .map { aspect-ratio: auto; min-height: 400px; }   /* the map fills the height of the list beside it */
 .neighborhood .cta { padding-top: 88px; padding-bottom: 96px; }
 
+/* FAQs page: questions grouped under headings, each opening to show its answer (no JavaScript),
+   and the fees table */
+.faq { padding: 8px var(--pad) 8px; }
+.faq-group { max-width: 880px; padding-top: 56px; }
+.faq-group h2 { font-size: clamp(28px, 2.6vw, 36px); margin-bottom: 12px; }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 18px 0; font-size: 17px; font-weight: 500; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); }   /* the arrow */
+.faq details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.faq summary:hover { color: var(--clay); }
+.faq summary:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; }
+.faq details p { margin: 0 0 14px; font-size: 16px; color: var(--ink-soft); max-width: 68ch; text-wrap: pretty; }
+.faq details p:last-child { margin-bottom: 20px; }
+.faq-intro { color: var(--ink-soft); max-width: 68ch; margin-bottom: 16px; }
+.fee-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.fee-table th, .fee-table td { text-align: left; vertical-align: top; padding: 13px 20px 13px 0; border-bottom: 1px solid var(--rule); font-weight: 400; }
+.fee-table thead th { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border-bottom-color: var(--rule-dark); }
+.fee-table tbody th { width: 28%; font-weight: 500; }
+.fee-table td { color: var(--ink-soft); }
+.fee-table td:nth-child(2) { width: 24%; color: var(--ink); font-weight: 500; }
+
 /* Availability page */
 .board-page { padding: 56px var(--pad) 96px; }
 .board-page h1 { margin-bottom: 20px; }
@@ -193,8 +215,8 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 .photo-grid .ph { cursor: zoom-in; }
 
 /* Tablets and phones */
-@media (max-width: 1000px) {
-  .site-header nav .hide-sm { display: none; }   /* Homes, Amenities and Neighborhood links; the name is long */
+@media (max-width: 1060px) {
+  .site-header nav .hide-sm { display: none; }   /* Homes, Amenities, Neighborhood and FAQs links; the name is long */
   .site-footer { grid-template-columns: 1fr; }   /* address, links and Equal Housing line stack */
 }
 @media (max-width: 900px) {
@@ -211,6 +233,12 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
   .section, .contact, .cta { padding-top: 64px; padding-bottom: 72px; }
   .area-grid { grid-template-columns: 1fr; padding-top: 48px; gap: 40px; }
   .neighborhood .section, .neighborhood .cta { padding-top: 56px; padding-bottom: 64px; }
+  .faq-group { padding-top: 40px; }
+  .fee-table, .fee-table tbody, .fee-table tr, .fee-table th, .fee-table td { display: block; width: auto; }   /* each fee becomes a small stacked block */
+  .fee-table thead { display: none; }
+  .fee-table tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .fee-table tbody th, .fee-table td { padding: 0; border: 0; width: auto; }
+  .fee-table td:nth-child(2) { width: auto; margin: 2px 0; }
   .hero-text { padding-top: 56px; padding-bottom: 48px; gap: 24px; }
   .plan-title h3 { font-size: 32px; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; padding-top: 24px; }

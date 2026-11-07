@@ -1,6 +1,6 @@
 # Instructions for AI assistants working on this site
 
-This is the website for La Mirage Apartments in Tempe. It is five plain HTML pages, one
+This is the website for La Mirage Apartments in Tempe. It is six plain HTML pages, one
 stylesheet, and a `photos/` folder. There is no build step and no framework. Keep it that way:
 no new libraries, no tooling, no JavaScript beyond the existing `lightbox.js`.
 
@@ -51,6 +51,13 @@ words and never leave placeholder text on a page.
    the credit line, so keep it with the photo. To use your own photo instead, save it over the
    `area-…` file and delete that card's `<p class="credit">` line; your own photos need no credit.
    Never add a photo copied from another website.
+
+## The FAQs page and the fees table
+
+`faqs.html` explains how to edit it in a comment at the top of the file. Each question is one
+`<details>` block and each fee is one `<tr>` line in the fees table. Spots still to fill in say
+`[FILL IN: ...]`; the page must not go live while any are left. Keep the fees table complete:
+every fee or charge a renter can be asked to pay belongs there.
 
 ## Changing words, phone number, email, hours, rent
 
