@@ -175,8 +175,16 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 
 /* FAQs page: questions grouped under headings, each opening to show its answer (no JavaScript),
    and the fees table */
-.faq { padding: 8px var(--pad) 8px; }
-.faq-group { max-width: 880px; padding-top: 56px; }
+.faq { max-width: calc(880px + 2 * var(--pad)); margin: 0 auto; padding: 8px var(--pad) 8px; }   /* one centered column */
+.faq-group { padding-top: 56px; }
+.faq-page .page-head { text-align: center; }
+.faq-page .page-head-grid { display: block; margin-top: 20px; }
+.faq-page .page-head-text { max-width: 820px; margin: 0 auto; align-items: center; }
+.faq-page h1 { font-size: clamp(40px, 4.6vw, 64px); }
+.faq-page .page-head .lede { max-width: 54ch; }
+.faq-page .cta { max-width: none; align-items: center; text-align: center; padding-top: 88px; padding-bottom: 96px; }
+.faq-page .cta h2 { font-size: clamp(30px, 3vw, 44px); }
+.faq-page .cta .btn-row { justify-content: center; }
 .faq-group h2 { font-size: clamp(28px, 2.6vw, 36px); margin-bottom: 12px; }
 .faq details { border-bottom: 1px solid var(--rule); }
 .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 18px 0; font-size: 17px; font-weight: 500; }
@@ -232,7 +240,7 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
   .brand { font-size: 20px; }
   .section, .contact, .cta { padding-top: 64px; padding-bottom: 72px; }
   .area-grid { grid-template-columns: 1fr; padding-top: 48px; gap: 40px; }
-  .neighborhood .section, .neighborhood .cta { padding-top: 56px; padding-bottom: 64px; }
+  .neighborhood .section, .neighborhood .cta, .faq-page .cta { padding-top: 56px; padding-bottom: 64px; }
   .faq-group { padding-top: 40px; }
   .fee-table, .fee-table tbody, .fee-table tr, .fee-table th, .fee-table td { display: block; width: auto; }   /* each fee becomes a small stacked block */
   .fee-table thead { display: none; }
