@@ -51,6 +51,8 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 .btn-clay:hover { background: var(--ink); color: var(--cream); }
 .btn-outline { border-color: #C6BAA9; color: var(--ink); }
 .btn-outline:hover { border-color: var(--ink); color: var(--ink); }
+.btn-portal { border-color: var(--clay); color: var(--clay); background: transparent; }   /* Tenant Portal button in the header */
+.btn-portal:hover { background: var(--clay); color: var(--cream); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 
 /* Header (same on every page) */
@@ -64,7 +66,7 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-family: var(--serif); font-size: 24px; }
 .brand img { width: 40px; height: 40px; object-fit: contain; }
-.site-header nav { display: flex; align-items: center; gap: 32px; font-size: 14px; letter-spacing: 0.02em; }
+.site-header nav { display: flex; align-items: center; gap: 28px; font-size: 14px; letter-spacing: 0.02em; }
 .site-header nav a:not(.btn) { color: var(--ink-soft); }
 .site-header nav a:not(.btn):hover { color: var(--ink); }
 .site-header nav .btn { padding: 11px 20px; }
@@ -193,7 +195,7 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 .photo-grid .ph { cursor: zoom-in; }
 
 /* Tablets and phones */
-@media (max-width: 1180px) {
+@media (max-width: 1200px) {
   .site-header nav .hide-sm { display: none; }   /* phones and tablets: hide Homes, Amenities, Neighborhood, FAQs and Tenant Portal so the header fits on one line */
   .site-footer { grid-template-columns: 1fr; }   /* address, links and Equal Housing line stack */
 }
