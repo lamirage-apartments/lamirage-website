@@ -193,8 +193,8 @@ h2 { font-size: clamp(36px, 4vw, 56px); text-wrap: balance; }
 .photo-grid .ph { cursor: zoom-in; }
 
 /* Tablets and phones */
-@media (max-width: 1000px) {
-  .site-header nav .hide-sm { display: none; }   /* Homes, Amenities and Neighborhood links; the name is long */
+@media (max-width: 1180px) {
+  .site-header nav .hide-sm { display: none; }   /* phones and tablets: hide Homes, Amenities, Neighborhood, FAQs and Tenant Portal so the header fits on one line */
   .site-footer { grid-template-columns: 1fr; }   /* address, links and Equal Housing line stack */
 }
 @media (max-width: 900px) {
